@@ -124,8 +124,8 @@
 <div id="loginAnim"><video id="loginVideo" src="jester_intro.mp4" playsinline preload="auto"></video><button class="skip-btn" onclick="skipLoginAnim()">SKIP >></button><div class="anim-text"><h2>SELAMAT DATANG</h2><p>Di Dikzz Store</p></div></div>
 <div id="authPage"><div style="text-align:center;margin-top:20px"><div style="width:64px;height:64px;background:linear-gradient(135deg,#ff8a9b,#ff5c7a);border-radius:18px;display:grid;place-items:center;font-size:32px;font-weight:900;color:#1a0a0e;margin:0 auto">D</div><h2 style="margin-top:16px;letter-spacing:2px">DIKZZ STORE</h2><p style="color:#94a3b8;font-size:14px;margin-top:6px">Login dulu buat masuk ke web</p></div><div class="auth-box"><div class="auth-tabs"><button class="auth-tab active" id="tabLogin" onclick="switchTab('login')">Masuk</button><button class="auth-tab" id="tabRegister" onclick="switchTab('register')">Daftar</button></div><input class="auth-input" id="authUser" placeholder="Username" autocomplete="username" onkeydown="if(event.key==='Enter')document.getElementById('authPass').focus()"><input class="auth-input" id="authPass" type="password" placeholder="Password" autocomplete="current-password" onkeydown="if(event.key==='Enter')doAuth()"><button class="auth-btn" id="authBtn" onclick="doAuth()">Masuk</button><p class="auth-msg" id="authMsg"></p><p style="color:#64748b;font-size:12px;text-align:center;line-height:1.6;margin-top:10px">Akun tersimpan di HP ini.<br>Keluar web terus masuk lagi, akun nggak ilang.</p></div></div>
 <div class="container" id="mainContent" style="display:none">
-<header><div class="brand"><div class="logo">D</div><div><h3>DIKZZ</h3><p>STORE</p></div></div><button class="burger" id="burgerBtn" onclick="document.getElementById('menu').classList.toggle('show')">☰</button><nav class="menu" id="menu"><a href="https://whatsapp.com/channel/0029VbGjWxlEquiXL7vYIM3F">Saluran Testimoni</a><a href="https://wa.me/628842110366">Chat Admin</a><a href="#" onclick="return bukaBan()">Buka Ban (Admin)</a><a href="#" class="logout-link" onclick="return logout()">Keluar Akun</a></nav></header>
-<div style="background:#0b1e3a;border:1px solid #1e3a5f;border-radius:16px;padding:12px 16px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center"><span style="color:#94a3b8;font-size:13px">Login sebagai:</span><b id="userNameTampil" style="color:#7dd3fc;font-size:15px">-</b></div>
+<header><div class="brand"><div class="logo">D</div><div><h3>DIKZZ</h3><p>STORE</p></div></div><button class="burger" id="burgerBtn" onclick="document.getElementById('menu').classList.toggle('show')">☰</button><nav class="menu" id="menu"><a href="https://whatsapp.com/channel/0029VbGjWxlEquiXL7vYIM3F">Saluran Testimoni</a><a href="https://wa.me/628842110366">Chat Admin</a><a href="#" onclick="return bukaBan()">Buka Ban (Admin)</a><!-- PISAH: MENU VIP --><a href="#" onclick="return aktifkanVIP()">👑 Aktifkan VIP 5K</a><!-- END PISAH MENU VIP --><a href="#" class="logout-link" onclick="return logout()">Keluar Akun</a></nav></header>
+<div style="background:#0b1e3a;border:1px solid #1e3a5f;border-radius:16px;padding:12px 16px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center"><span style="color:#94a3b8;font-size:13px">Login sebagai:</span><span><b id="userNameTampil" style="color:#7dd3fc;font-size:15px">-</b></span></div>
 <div class="clock-card"><small>WAKTU SEKARANG</small><div class="clock" id="clock">00 . 00 . 00</div><div class="date" id="date">-</div><button class="music" onclick="toggleMusic()"><div class="play" id="playIcon">▶</div><div><h3>PUTAR MUSIK</h3><p id="musicText">Tekan untuk memutar</p></div></button><audio id="audio" src="ssstik.io_1798112815674.mp3" loop preload="none"></audio></div>
 <div class="countdown-card"><div class="rilis-label">web update dalam</div><div class="countdown-row"><div class="count-box"><b id="cdHari">00</b><span>HARI</span></div><div class="count-box"><b id="cdJam">00</b><span>JAM</span></div><div class="count-box"><b id="cdMenit">00</b><span>MENIT</span></div><div class="count-box"><b id="cdDetik">00</b><span>DETIK</span></div></div><div class="countdown-date">jum'at, 1 januari 2027 · 13.00 WIB</div><a class="rilis-btn" href="https://wa.me/628842110366?text=halo%20min,%20aku%20mau%20tanya%20soal%20update">Segera update</a></div>
 
@@ -174,7 +174,7 @@
 </div>
 <!-- END PISAH SHOLAT -->
 
-<div class="tab-wrap"><h3 style="font-size:20px">🎁 Tukar Hadiah</h3><p style="color:#94a3b8;font-size:14px;margin-top:6px">Saldo absen bisa ditukar jadi fitur. Klik tukar, langsung chat admin buat aktifin.</p><div style="background:#050b18;border:1px solid #334155;border-radius:16px;padding:16px;margin-top:16px"><b>✨ Fitur Baru - 5K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 5.000 saldo • 5 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Fitur ini hanya admin yang nentuin.</p><button class="tab-btn" style="background:#22c55e;color:white" onclick="tabTukar(5000,'Fitur Baru - 5K')">Tukar - Rp 5.000</button></div><div style="background:#050b18;border:1px solid #334155;border-radius:16px;padding:16px;margin-top:12px"><b>👑 Fitur Update Pro dari Admin - 10K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 10.000 saldo • 10 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Kalian bisa request fitur sendiri.</p><button class="tab-btn" style="background:#8b5cf6;color:white" onclick="tabTukar(10000,'Fitur Update Pro dari Admin - 10K')">Tukar - Rp 10.000</button></div><div style="background:#050b18;border:1px solid #f59e0b;border-radius:16px;padding:16px;margin-top:12px"><b>🔓 Kode Unban - 15K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 15.000 saldo • 15 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Buat buka akun yang ke-ban. Setelah tukar, admin kirim kode-nya lewat WA.</p><button class="tab-btn" style="background:#f59e0b;color:black" onclick="tabTukar(15000,'Kode Unban - 15K')">Tukar - Rp 15.000</button></div><p style="color:#64748b;font-size:12px;text-align:center;margin-top:14px">Fitur diaktifkan manual oleh admin setelah verifikasi di WA.</p></div>
+<div class="tab-wrap"><h3 style="font-size:20px">🎁 Tukar Hadiah</h3><p style="color:#94a3b8;font-size:14px;margin-top:6px">Saldo absen bisa ditukar jadi fitur. Klik tukar, langsung chat admin buat aktifin.</p><div style="background:#050b18;border:1px solid #334155;border-radius:16px;padding:16px;margin-top:16px"><b>👑 Paket VIP - 5K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 5.000 saldo • 5 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Tema ungu neon + badge 👑 VIP + bintang emas jatuh + nama chat emas. Admin kirim kodenya lewat WA.</p><button class="tab-btn" style="background:#22c55e;color:white" onclick="tabTukar(5000,'Paket VIP - 5K')">Tukar - Rp 5.000</button></div><div style="background:#050b18;border:1px solid #334155;border-radius:16px;padding:16px;margin-top:12px"><b>👑 Fitur Update Pro dari Admin - 10K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 10.000 saldo • 10 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Kalian bisa request fitur sendiri.</p><button class="tab-btn" style="background:#8b5cf6;color:white" onclick="tabTukar(10000,'Fitur Update Pro dari Admin - 10K')">Tukar - Rp 10.000</button></div><div style="background:#050b18;border:1px solid #f59e0b;border-radius:16px;padding:16px;margin-top:12px"><b>🔓 Kode Unban - 15K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 15.000 saldo • 15 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Buat buka akun yang ke-ban. Setelah tukar, admin kirim kode-nya lewat WA.</p><button class="tab-btn" style="background:#f59e0b;color:black" onclick="tabTukar(15000,'Kode Unban - 15K')">Tukar - Rp 15.000</button></div><p style="color:#64748b;font-size:12px;text-align:center;margin-top:14px">Fitur diaktifkan manual oleh admin setelah verifikasi di WA.</p></div>
 <div class="product"><small>PRODUCT</small><div class="line"></div><div class="picon">⌘</div><h3>Nokos &amp; Web Nokos</h3><p>Nomor WhatsApp &amp; Web</p></div>
 <h1>Bayar dengan <span>mudah.</span></h1><p class="desc">Pilih produk lalu hubungi admin untuk memastikan total dan instruksi pembayaran. By Dikzz Store, dijamin amanah 100%.</p>
 <h2 class="section">List Harga Nokos &amp; Web Nokos</h2>
@@ -211,7 +211,7 @@ function switchTab(mode){authMode=mode;document.getElementById('tabLogin').class
 function getUsers(){try{return JSON.parse(localStorage.getItem('dikzz_users')||'{}');}catch(e){return {};}}
 async function hashPass(pass){if(window.crypto&&crypto.subtle){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pass));return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');}let h=0;for(let i=0;i<pass.length;i++){h=(h<<5)-h+pass.charCodeAt(i);h|=0;}return 'fallback'+h;}
 function tampilTombol(show){document.getElementById('botBtn').style.display=show?'block':'none';document.getElementById('chatBtn').style.display=show?'block':'none';if(!show){document.getElementById('botBox').classList.remove('show');document.getElementById('chatBox').classList.remove('show');}}
-function showMain(){document.getElementById('authPage').classList.remove('show');document.getElementById('mainContent').style.display='block';document.getElementById('userNameTampil').textContent=localStorage.getItem('dikzz_session')||'-';tampilTombol(true);stopMusic();tabTampilkan();botGuardCheck();chatRender();if(!sholatSudahDimuat){sholatSudahDimuat=true;ambilSholat();}}
+function showMain(){document.getElementById('authPage').classList.remove('show');document.getElementById('mainContent').style.display='block';document.getElementById('userNameTampil').textContent=localStorage.getItem('dikzz_session')||'-';tampilTombol(true);stopMusic();tabTampilkan();botGuardCheck();chatRender();if(typeof terapkanVIP==='function')terapkanVIP();if(!sholatSudahDimuat){sholatSudahDimuat=true;ambilSholat();}}
 function stopLoginAnim(){const anim=document.getElementById('loginAnim'),vid=document.getElementById('loginVideo');if(loginTimer){clearTimeout(loginTimer);loginTimer=null;}anim.classList.remove('show');if(vid){vid.pause();try{vid.currentTime=0;}catch(e){}}}
 function playLoginAnim(){tampilTombol(false);stopMusic();const anim=document.getElementById('loginAnim'),vid=document.getElementById('loginVideo');anim.classList.add('show');if(vid){vid.muted=false;vid.volume=1;try{vid.currentTime=0;}catch(e){}vid.play().catch(()=>{vid.muted=true;vid.play().catch(()=>{});});}if(loginTimer)clearTimeout(loginTimer);loginTimer=setTimeout(skipLoginAnim,16000);}
 function skipLoginAnim(){stopLoginAnim();showMain();}
@@ -261,7 +261,7 @@ function botToggle(){let box=document.getElementById('botBox');box.classList.tog
 function botAdd(teks,me){let c=document.getElementById('botChat');let d=document.createElement('div');d.className='botMsg'+(me?' me':'');d.innerText=teks;c.appendChild(d);c.scrollTop=c.scrollHeight;}
 function botAsk(q){document.getElementById('botBox').classList.add('show');if(!botOpened){botOpened=true;botAdd('Halo! Gue Bot Dikzz 🤖');}botSend(q);}
 function botSend(teksManual){let inp=document.getElementById('botInput');let q=(teksManual||inp.value).trim();if(!q)return;botAdd(q,true);inp.value='';setTimeout(()=>botAdd(botJawab(q)),400);}
-function botJawab(q){q=q.toLowerCase();if(q.includes('sholat')||q.includes('solat'))return sholatData?('🕌 JADWAL SHOLAT HARI INI:\nSubuh '+sholatData.Fajr.slice(0,5)+'\nDzuhur '+sholatData.Dhuhr.slice(0,5)+'\nAshar '+sholatData.Asr.slice(0,5)+'\nMaghrib '+sholatData.Maghrib.slice(0,5)+'\nIsya '+sholatData.Isha.slice(0,5)+'\n\nPencet card Jadwal Sholat buat lihat countdown-nya!'):'Jadwal sholat lagi dimuat, pencet card Jadwal Sholat dulu ya 🕌';if(q.includes('unban')||q.includes('buka kunci')||q.includes('buka ban'))return 'Cara biar akun kamu pulih:\n\n1. Tukar Kode Unban 15K\n2. Chat admin harus pakai tukar hadiah\n3. Kalau udah dapat kode unban nya jangan dibagikan, kalau dibagikan akan admin ubah.';if(q.includes('harga')||q.includes('nokos')||q.includes('beli'))return '💰 HARGA NOKOS:\n• Nokos Biasa: Rp 3.000 - 5.000\n• Web Nokos: Rp 10.000\n\nChat admin buat beli ya!';if(q.includes('absen'))return '📅 CARA ABSEN:\nLogin tiap hari > klik Absen Hari Ini\nDapet Rp 1.000 otomatis!\n5 hari = Rp 5.000, 10 hari = Rp 10.000, 15 hari = Rp 15.000';if(q.includes('tukar')||q.includes('hadiah')||q.includes('fitur'))return '🎁 TUKAR HADIAH:\n• 5K = Fitur Baru (admin yang nentuin)\n• 10K = Fitur Update Pro (kalian bisa request fitur sendiri)\n• 15K = Kode Unban (buka akun ke-ban)\n\nKlik Tukar, langsung ke WA admin!';if(q.includes('bayar')||q.includes('qris')||q.includes('payment'))return '💳 CARA BAYAR:\n1. Scan QRIS di web\n2. Atau transfer NoRek\n3. Cek nama + nominal\n4. Klik "kalo dah bayar pencet ni"';if(q.includes('ban')||q.includes('banned')||q.includes('ke ban')||q.includes('kunci'))return '⛔ CARA BIAR AKUN KE-BAN:\n\n1. Ganti tanggal / jam HP ke belakang (mundur)\n2. Edit saldo pake Inspect / ubah data di HP\n3. Klik spam tombol absen (>8x dalam 2 detik) = LANGSUNG BAN PERMANEN!\n4. Toxic di Chat Bareng 1x = LANGSUNG BAN PERMANEN!\n5. Maksa tukar hadiah pas akun udah ke-ban\n\nKalo udah ke-ban, tombol absen jadi "Akun Terkunci".';if(q.includes('admin')||q.includes('chat')||q==='min')return 'Chat admin di sini ya:\nhttps://wa.me/628842110366';if(q.includes('halo')||q.includes('hai')||q==='hi')return 'Halo juga! 😁 Mau beli nokos atau mau absen dulu?';return 'Gue belum paham 😅\nCoba ketik: harga / absen / tukar / bayar / admin / cara ke ban / cara unban / sholat';}
+function botJawab(q){q=q.toLowerCase();if(q.includes('vip'))return '👑 PAKET VIP 5K:\nTema ungu neon + badge VIP + bintang emas jatuh + nama chat emas.\nTukar 5K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan VIP 5K.';if(q.includes('sholat')||q.includes('solat'))return sholatData?('🕌 JADWAL SHOLAT HARI INI:\nSubuh '+sholatData.Fajr.slice(0,5)+'\nDzuhur '+sholatData.Dhuhr.slice(0,5)+'\nAshar '+sholatData.Asr.slice(0,5)+'\nMaghrib '+sholatData.Maghrib.slice(0,5)+'\nIsya '+sholatData.Isha.slice(0,5)+'\n\nPencet card Jadwal Sholat buat lihat countdown-nya!'):'Jadwal sholat lagi dimuat, pencet card Jadwal Sholat dulu ya 🕌';if(q.includes('unban')||q.includes('buka kunci')||q.includes('buka ban'))return 'Cara biar akun kamu pulih:\n\n1. Tukar Kode Unban 15K\n2. Chat admin harus pakai tukar hadiah\n3. Kalau udah dapat kode unban nya jangan dibagikan, kalau dibagikan akan admin ubah.';if(q.includes('harga')||q.includes('nokos')||q.includes('beli'))return '💰 HARGA NOKOS:\n• Nokos Biasa: Rp 3.000 - 5.000\n• Web Nokos: Rp 10.000\n\nChat admin buat beli ya!';if(q.includes('absen'))return '📅 CARA ABSEN:\nLogin tiap hari > klik Absen Hari Ini\nDapet Rp 1.000 otomatis!\n5 hari = Rp 5.000, 10 hari = Rp 10.000, 15 hari = Rp 15.000';if(q.includes('tukar')||q.includes('hadiah')||q.includes('fitur'))return '🎁 TUKAR HADIAH:\n• 5K = Paket VIP (tema ungu neon + badge VIP + bintang emas)\n• 10K = Fitur Update Pro (kalian bisa request fitur sendiri)\n• 15K = Kode Unban (buka akun ke-ban)\n\nKlik Tukar, langsung ke WA admin!';if(q.includes('bayar')||q.includes('qris')||q.includes('payment'))return '💳 CARA BAYAR:\n1. Scan QRIS di web\n2. Atau transfer NoRek\n3. Cek nama + nominal\n4. Klik "kalo dah bayar pencet ni"';if(q.includes('ban')||q.includes('banned')||q.includes('ke ban')||q.includes('kunci'))return '⛔ CARA BIAR AKUN KE-BAN:\n\n1. Ganti tanggal / jam HP ke belakang (mundur)\n2. Edit saldo pake Inspect / ubah data di HP\n3. Klik spam tombol absen (>8x dalam 2 detik) = LANGSUNG BAN PERMANEN!\n4. Toxic di Chat Bareng 1x = LANGSUNG BAN PERMANEN!\n5. Maksa tukar hadiah pas akun udah ke-ban\n\nKalo udah ke-ban, tombol absen jadi "Akun Terkunci".';if(q.includes('admin')||q.includes('chat')||q==='min')return 'Chat admin di sini ya:\nhttps://wa.me/628842110366';if(q.includes('halo')||q.includes('hai')||q==='hi')return 'Halo juga! 😁 Mau beli nokos atau mau absen dulu?';return 'Gue belum paham 😅\nCoba ketik: harga / absen / tukar / vip / bayar / admin / cara ke ban / cara unban / sholat';}
 
 let chatUnread=0,chatChannel=null,chatSpam=[];
 try{chatChannel=new BroadcastChannel('dikzz_chat');chatChannel.onmessage=()=>chatRender();}catch(e){}
@@ -318,6 +318,68 @@ function renderSholat(){
   document.getElementById('sholatCountdownMini').textContent=teks;
 }
 // END PISAH SHOLAT
+
+// PISAH: PAKET VIP 5K
+const KODE_VIP = 'VIP5K-DIKZZ-GACOR';
+(function(){
+  let style = document.createElement('style');
+  style.textContent = `
+    body.vip-on{background:radial-gradient(circle at top,#2e1065,#050b18 60%)}
+    body.vip-on .card,body.vip-on .clock-card,body.vip-on .tab-wrap,body.vip-on .countdown-card{border-color:#8b5cf6;box-shadow:0 0 24px rgba(139,92,246,.35)}
+    body.vip-on h1 span{background:linear-gradient(90deg,#facc15,#c084fc);-webkit-background-clip:text;color:transparent}
+    body.vip-on .chatMsg.me b{color:#facc15}
+    #vipBadge{display:none;background:linear-gradient(90deg,#f59e0b,#facc15);color:#1a0a0e;font-size:11px;font-weight:900;padding:4px 10px;border-radius:99px;margin-left:8px;letter-spacing:1px}
+    #vipStars{position:fixed;inset:0;pointer-events:none;z-index:0}
+    .container{position:relative;z-index:1}
+  `;
+  document.head.appendChild(style);
+  let badge = document.createElement('span');
+  badge.id = 'vipBadge';
+  badge.textContent = '👑 VIP';
+  document.getElementById('userNameTampil').after(badge);
+})();
+function buatBintangVIP(){
+  if(document.getElementById('vipStars')) return;
+  let canvas = document.createElement('canvas');
+  canvas.id = 'vipStars';
+  document.body.appendChild(canvas);
+  let ctx = canvas.getContext('2d'), bintang = [];
+  function ukuran(){canvas.width = innerWidth;canvas.height = innerHeight;}
+  ukuran(); addEventListener('resize', ukuran);
+  for(let i=0;i<70;i++) bintang.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2+0.5,s:Math.random()*1.2+0.3});
+  (function gerak(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle = '#facc15';
+    bintang.forEach(b=>{
+      ctx.beginPath();ctx.arc(b.x,b.y,b.r,0,Math.PI*2);ctx.fill();
+      b.y += b.s; b.x -= b.s*0.4;
+      if(b.y > canvas.height){b.y = -5;b.x = Math.random()*canvas.width;}
+    });
+    if(document.body.classList.contains('vip-on')) requestAnimationFrame(gerak);
+  })();
+}
+function terapkanVIP(){
+  let aktif = localStorage.getItem('dikzz_vip')==='1';
+  document.body.classList.toggle('vip-on', aktif);
+  document.getElementById('vipBadge').style.display = aktif ? 'inline-block' : 'none';
+  if(aktif) buatBintangVIP();
+}
+function aktifkanVIP(){
+  document.getElementById('menu').classList.remove('show');
+  if(localStorage.getItem('dikzz_vip')==='1'){alert('👑 VIP kamu udah aktif!');return false;}
+  let kode = prompt('Masukin kode VIP dari admin:');
+  if(kode === null) return false;
+  if(kode.trim().toUpperCase() === KODE_VIP){
+    localStorage.setItem('dikzz_vip','1');
+    terapkanVIP();
+    alert('👑 SELAMAT! Paket VIP 5K aktif permanen di HP ini!');
+  } else {
+    alert('❌ Kode VIP salah. Minta kode yang bener ke admin ya.');
+  }
+  return false;
+}
+terapkanVIP();
+// END PISAH PAKET VIP 5K
 
 if(localStorage.getItem('dikzz_session')){showMain();}else{showAuth();}
 chatRender();setMusicUI();
