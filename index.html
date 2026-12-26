@@ -32,7 +32,7 @@
   .brand h3{font-size:19px;letter-spacing:2px;line-height:1}
   .brand p{color:#7c93b3;font-size:12px;letter-spacing:4px;margin-top:5px}
   .burger{width:52px;height:52px;background:#0b1526;border:1px solid #1e293b;border-radius:14px;color:white;font-size:24px;cursor:pointer}
-  .menu{display:none;position:absolute;top:70px;right:0;background:#0b1526;border:1px solid #1e293b;border-radius:16px;padding:10px;width:220px;z-index:10}
+  .menu{display:none;position:absolute;top:70px;right:0;background:#0b1526;border:1px solid #1e293b;border-radius:16px;padding:10px;width:230px;z-index:10}
   .menu a{display:block;color:white;text-decoration:none;padding:12px;border-radius:10px;font-weight:600}
   .menu.show{display:block}
   .clock-card{background:#0b1526;border:1px solid #1e293b;border-radius:24px;padding:24px;margin-bottom:30px}
@@ -124,7 +124,7 @@
 <div id="loginAnim"><video id="loginVideo" src="jester_intro.mp4" playsinline preload="auto"></video><button class="skip-btn" onclick="skipLoginAnim()">SKIP >></button><div class="anim-text"><h2>SELAMAT DATANG</h2><p>Di Dikzz Store</p></div></div>
 <div id="authPage"><div style="text-align:center;margin-top:20px"><div style="width:64px;height:64px;background:linear-gradient(135deg,#ff8a9b,#ff5c7a);border-radius:18px;display:grid;place-items:center;font-size:32px;font-weight:900;color:#1a0a0e;margin:0 auto">D</div><h2 style="margin-top:16px;letter-spacing:2px">DIKZZ STORE</h2><p style="color:#94a3b8;font-size:14px;margin-top:6px">Login dulu buat masuk ke web</p></div><div class="auth-box"><div class="auth-tabs"><button class="auth-tab active" id="tabLogin" onclick="switchTab('login')">Masuk</button><button class="auth-tab" id="tabRegister" onclick="switchTab('register')">Daftar</button></div><input class="auth-input" id="authUser" placeholder="Username" autocomplete="username" onkeydown="if(event.key==='Enter')document.getElementById('authPass').focus()"><input class="auth-input" id="authPass" type="password" placeholder="Password" autocomplete="current-password" onkeydown="if(event.key==='Enter')doAuth()"><button class="auth-btn" id="authBtn" onclick="doAuth()">Masuk</button><p class="auth-msg" id="authMsg"></p><p style="color:#64748b;font-size:12px;text-align:center;line-height:1.6;margin-top:10px">Akun tersimpan di HP ini.<br>Keluar web terus masuk lagi, akun nggak ilang.</p></div></div>
 <div class="container" id="mainContent" style="display:none">
-<header><div class="brand"><div class="logo">D</div><div><h3>DIKZZ</h3><p>STORE</p></div></div><button class="burger" id="burgerBtn" onclick="document.getElementById('menu').classList.toggle('show')">☰</button><nav class="menu" id="menu"><a href="https://whatsapp.com/channel/0029VbGjWxlEquiXL7vYIM3F">Saluran Testimoni</a><a href="https://wa.me/628842110366">Chat Admin</a><a href="#" onclick="return bukaBan()">Buka Ban (Admin)</a><!-- PISAH: MENU VIP --><a href="#" onclick="return aktifkanVIP()">👑 Aktifkan VIP 5K</a><!-- END PISAH MENU VIP --><!-- PISAH: MENU PRO --><a href="#" onclick="return aktifkanPRO()">💎 Aktifkan PRO 10K</a><a href="#" onclick="return bukaPengaturanPRO()">⚙️ Pengaturan PRO</a><!-- END PISAH MENU PRO --><a href="#" class="logout-link" onclick="return logout()">Keluar Akun</a></nav></header>
+<header><div class="brand"><div class="logo">D</div><div><h3>DIKZZ</h3><p>STORE</p></div></div><button class="burger" id="burgerBtn" onclick="document.getElementById('menu').classList.toggle('show')">☰</button><nav class="menu" id="menu"><a href="https://whatsapp.com/channel/0029VbGjWxlEquiXL7vYIM3F">Saluran Testimoni</a><a href="https://wa.me/628842110366">Chat Admin</a><a href="#" onclick="return bukaBan()">Buka Ban (Admin)</a><!-- PISAH: MENU VIP --><a href="#" onclick="return aktifkanVIP()">👑 Aktifkan VIP 5K</a><!-- END PISAH MENU VIP --><!-- PISAH: MENU PRO --><a href="#" onclick="return aktifkanPRO()">💎 Aktifkan PRO 10K</a><a href="#" onclick="return bukaPengaturanPRO()">⚙️ Pengaturan PRO</a><!-- END PISAH MENU PRO --><!-- PISAH: MENU LEGEND --><a href="#" onclick="return aktifkanLEGEND()">🌌 Aktifkan LEGEND 20K</a><a href="#" onclick="return bukaPengaturanLEGEND()">⚙️ Pengaturan LEGEND</a><!-- END PISAH MENU LEGEND --><a href="#" class="logout-link" onclick="return logout()">Keluar Akun</a></nav></header>
 <div style="background:#0b1e3a;border:1px solid #1e3a5f;border-radius:16px;padding:12px 16px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center"><span style="color:#94a3b8;font-size:13px">Login sebagai:</span><span style="text-align:right"><b id="userNameTampil" style="color:#7dd3fc;font-size:15px">-</b></span></div>
 <div class="clock-card"><small>WAKTU SEKARANG</small><div class="clock" id="clock">00 . 00 . 00</div><div class="date" id="date">-</div><button class="music" onclick="toggleMusic()"><div class="play" id="playIcon">▶</div><div><h3>PUTAR MUSIK</h3><p id="musicText">Tekan untuk memutar</p></div></button><audio id="audio" src="ssstik.io_1798112815674.mp3" loop preload="none"></audio></div>
 <div class="countdown-card"><div class="rilis-label">web update dalam</div><div class="countdown-row"><div class="count-box"><b id="cdHari">00</b><span>HARI</span></div><div class="count-box"><b id="cdJam">00</b><span>JAM</span></div><div class="count-box"><b id="cdMenit">00</b><span>MENIT</span></div><div class="count-box"><b id="cdDetik">00</b><span>DETIK</span></div></div><div class="countdown-date">jum'at, 1 januari 2027 · 13.00 WIB</div><a class="rilis-btn" href="https://wa.me/628842110366?text=halo%20min,%20aku%20mau%20tanya%20soal%20update">Segera update</a></div>
@@ -175,6 +175,17 @@
 <!-- END PISAH SHOLAT -->
 
 <div class="tab-wrap"><h3 style="font-size:20px">🎁 Tukar Hadiah</h3><p style="color:#94a3b8;font-size:14px;margin-top:6px">Saldo absen bisa ditukar jadi fitur. Klik tukar, langsung chat admin buat aktifin.</p><div style="background:#050b18;border:1px solid #334155;border-radius:16px;padding:16px;margin-top:16px"><b>👑 Paket VIP - 5K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 5.000 saldo • 5 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Tema ungu neon + badge 👑 VIP + bintang emas jatuh + nama chat emas. Admin kirim kodenya lewat WA.</p><button class="tab-btn" style="background:#22c55e;color:white" onclick="tabTukar(5000,'Paket VIP - 5K')">Tukar - Rp 5.000</button></div><div style="background:#050b18;border:1px solid #22d3ee;border-radius:16px;padding:16px;margin-top:12px"><b>💎 Paket PRO Sultan - 10K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 10.000 saldo • 10 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Semua fitur VIP + 5 tema bebas ganti + avatar + gelar custom + badge 💎 PRO + nama chat pelangi + percikan sentuhan. Admin kirim kodenya lewat WA.</p><button class="tab-btn" style="background:linear-gradient(90deg,#22d3ee,#c084fc);color:#0f172a" onclick="tabTukar(10000,'Paket PRO Sultan - 10K')">Tukar - Rp 10.000</button></div><div style="background:#050b18;border:1px solid #f59e0b;border-radius:16px;padding:16px;margin-top:12px"><b>🔓 Kode Unban - 15K</b><p style="color:#94a3b8;font-size:13px;margin:6px 0">Harga tukar: Rp 15.000 saldo • 15 hari absen</p><p style="color:#cbd5e1;font-size:13px;margin-bottom:10px">Buat buka akun yang ke-ban. Setelah tukar, admin kirim kode-nya lewat WA.</p><button class="tab-btn" style="background:#f59e0b;color:black" onclick="tabTukar(15000,'Kode Unban - 15K')">Tukar - Rp 15.000</button></div><p style="color:#64748b;font-size:12px;text-align:center;margin-top:14px">Fitur diaktifkan manual oleh admin setelah verifikasi di WA.</p></div>
+
+<!-- PISAH: CARD LEGEND 20K -->
+<div style="background:linear-gradient(160deg,#1e1b4b,#000);border:1px solid #8b5cf6;border-radius:28px;padding:26px;margin-bottom:16px;box-shadow:0 0 30px rgba(139,92,246,.4)">
+<small style="color:#c4b5fd;letter-spacing:3px">PAKET TERMAHAL 👑</small>
+<h3 style="font-size:26px;margin:12px 0 8px">🌌 LEGEND GALAXY</h3>
+<div style="font-size:30px;font-weight:900;color:#facc15">Rp 20.000</div>
+<p style="color:#cbd5e1;font-size:14px;line-height:1.7;margin:12px 0">Semua fitur VIP + PRO, ditambah foto profil sendiri, background galaxy bergerak, hujan uang, warna nama bebas, badge LEGEND, tombol Mode Sultan, dan suara sambutan.<br><b style="color:white">Bayar langsung ke admin, nggak bisa ditukar pakai saldo absen.</b></p>
+<a href="https://wa.me/628842110366?text=halo%20min,%20aku%20mau%20beli%20PAKET%20LEGEND%20GALAXY%2020K" style="display:block;text-align:center;padding:16px;border-radius:14px;text-decoration:none;color:#0f172a;font-weight:900;background:linear-gradient(90deg,#facc15,#c084fc,#22d3ee)">💬 Beli LEGEND 20K</a>
+</div>
+<!-- END PISAH CARD LEGEND -->
+
 <div class="product"><small>PRODUCT</small><div class="line"></div><div class="picon">⌘</div><h3>Nokos &amp; Web Nokos</h3><p>Nomor WhatsApp &amp; Web</p></div>
 <h1>Bayar dengan <span>mudah.</span></h1><p class="desc">Pilih produk lalu hubungi admin untuk memastikan total dan instruksi pembayaran. By Dikzz Store, dijamin amanah 100%.</p>
 <h2 class="section">List Harga Nokos &amp; Web Nokos</h2>
@@ -211,7 +222,7 @@ function switchTab(mode){authMode=mode;document.getElementById('tabLogin').class
 function getUsers(){try{return JSON.parse(localStorage.getItem('dikzz_users')||'{}');}catch(e){return {};}}
 async function hashPass(pass){if(window.crypto&&crypto.subtle){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pass));return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');}let h=0;for(let i=0;i<pass.length;i++){h=(h<<5)-h+pass.charCodeAt(i);h|=0;}return 'fallback'+h;}
 function tampilTombol(show){document.getElementById('botBtn').style.display=show?'block':'none';document.getElementById('chatBtn').style.display=show?'block':'none';if(!show){document.getElementById('botBox').classList.remove('show');document.getElementById('chatBox').classList.remove('show');}}
-function showMain(){document.getElementById('authPage').classList.remove('show');document.getElementById('mainContent').style.display='block';document.getElementById('userNameTampil').textContent=localStorage.getItem('dikzz_session')||'-';tampilTombol(true);stopMusic();tabTampilkan();botGuardCheck();chatRender();if(typeof terapkanVIP==='function')terapkanVIP();if(typeof terapkanPRO==='function')terapkanPRO();if(!sholatSudahDimuat){sholatSudahDimuat=true;ambilSholat();}}
+function showMain(){document.getElementById('authPage').classList.remove('show');document.getElementById('mainContent').style.display='block';document.getElementById('userNameTampil').textContent=localStorage.getItem('dikzz_session')||'-';tampilTombol(true);stopMusic();tabTampilkan();botGuardCheck();chatRender();if(typeof terapkanVIP==='function')terapkanVIP();if(typeof terapkanPRO==='function')terapkanPRO();if(typeof terapkanLEGEND==='function'){terapkanLEGEND();if(localStorage.getItem('dikzz_legend')==='1')suaraSambutanLEGEND();}if(!sholatSudahDimuat){sholatSudahDimuat=true;ambilSholat();}}
 function stopLoginAnim(){const anim=document.getElementById('loginAnim'),vid=document.getElementById('loginVideo');if(loginTimer){clearTimeout(loginTimer);loginTimer=null;}anim.classList.remove('show');if(vid){vid.pause();try{vid.currentTime=0;}catch(e){}}}
 function playLoginAnim(){tampilTombol(false);stopMusic();const anim=document.getElementById('loginAnim'),vid=document.getElementById('loginVideo');anim.classList.add('show');if(vid){vid.muted=false;vid.volume=1;try{vid.currentTime=0;}catch(e){}vid.play().catch(()=>{vid.muted=true;vid.play().catch(()=>{});});}if(loginTimer)clearTimeout(loginTimer);loginTimer=setTimeout(skipLoginAnim,16000);}
 function skipLoginAnim(){stopLoginAnim();showMain();}
@@ -261,7 +272,7 @@ function botToggle(){let box=document.getElementById('botBox');box.classList.tog
 function botAdd(teks,me){let c=document.getElementById('botChat');let d=document.createElement('div');d.className='botMsg'+(me?' me':'');d.innerText=teks;c.appendChild(d);c.scrollTop=c.scrollHeight;}
 function botAsk(q){document.getElementById('botBox').classList.add('show');if(!botOpened){botOpened=true;botAdd('Halo! Gue Bot Dikzz 🤖');}botSend(q);}
 function botSend(teksManual){let inp=document.getElementById('botInput');let q=(teksManual||inp.value).trim();if(!q)return;botAdd(q,true);inp.value='';setTimeout(()=>botAdd(botJawab(q)),400);}
-function botJawab(q){q=q.toLowerCase();if(q.includes('pro')||q.includes('sultan'))return '💎 PAKET PRO SULTAN 10K:\nSemua fitur VIP + 5 tema bebas ganti + avatar + gelar custom + badge PRO + nama chat pelangi.\nTukar 10K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan PRO 10K.';if(q.includes('vip'))return '👑 PAKET VIP 5K:\nTema ungu neon + badge VIP + bintang emas jatuh + nama chat emas.\nTukar 5K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan VIP 5K.';if(q.includes('sholat')||q.includes('solat'))return sholatData?('🕌 JADWAL SHOLAT HARI INI:\nSubuh '+sholatData.Fajr.slice(0,5)+'\nDzuhur '+sholatData.Dhuhr.slice(0,5)+'\nAshar '+sholatData.Asr.slice(0,5)+'\nMaghrib '+sholatData.Maghrib.slice(0,5)+'\nIsya '+sholatData.Isha.slice(0,5)+'\n\nPencet card Jadwal Sholat buat lihat countdown-nya!'):'Jadwal sholat lagi dimuat, pencet card Jadwal Sholat dulu ya 🕌';if(q.includes('unban')||q.includes('buka kunci')||q.includes('buka ban'))return 'Cara biar akun kamu pulih:\n\n1. Tukar Kode Unban 15K\n2. Chat admin harus pakai tukar hadiah\n3. Kalau udah dapat kode unban nya jangan dibagikan, kalau dibagikan akan admin ubah.';if(q.includes('harga')||q.includes('nokos')||q.includes('beli'))return '💰 HARGA NOKOS:\n• Nokos Biasa: Rp 3.000 - 5.000\n• Web Nokos: Rp 10.000\n\nChat admin buat beli ya!';if(q.includes('absen'))return '📅 CARA ABSEN:\nLogin tiap hari > klik Absen Hari Ini\nDapet Rp 1.000 otomatis!\n5 hari = Rp 5.000, 10 hari = Rp 10.000, 15 hari = Rp 15.000';if(q.includes('tukar')||q.includes('hadiah')||q.includes('fitur'))return '🎁 TUKAR HADIAH:\n• 5K = Paket VIP (tema ungu neon + badge VIP + bintang emas)\n• 10K = Paket PRO Sultan (semua VIP + 5 tema + avatar + gelar custom + nama chat pelangi)\n• 15K = Kode Unban (buka akun ke-ban)\n\nKlik Tukar, langsung ke WA admin!';if(q.includes('bayar')||q.includes('qris')||q.includes('payment'))return '💳 CARA BAYAR:\n1. Scan QRIS di web\n2. Atau transfer NoRek\n3. Cek nama + nominal\n4. Klik "kalo dah bayar pencet ni"';if(q.includes('ban')||q.includes('banned')||q.includes('ke ban')||q.includes('kunci'))return '⛔ CARA BIAR AKUN KE-BAN:\n\n1. Ganti tanggal / jam HP ke belakang (mundur)\n2. Edit saldo pake Inspect / ubah data di HP\n3. Klik spam tombol absen (>8x dalam 2 detik) = LANGSUNG BAN PERMANEN!\n4. Toxic di Chat Bareng 1x = LANGSUNG BAN PERMANEN!\n5. Maksa tukar hadiah pas akun udah ke-ban\n6. Otak-atik web, klik kanan, F12, View Source = LANGSUNG BAN PERMANEN!\n\nKalo udah ke-ban, tombol absen jadi "Akun Terkunci".';if(q.includes('admin')||q.includes('chat')||q==='min')return 'Chat admin di sini ya:\nhttps://wa.me/628842110366';if(q.includes('halo')||q.includes('hai')||q==='hi')return 'Halo juga! 😁 Mau beli nokos atau mau absen dulu?';return 'Gue belum paham 😅\nCoba ketik: harga / absen / tukar / vip / pro / bayar / admin / cara ke ban / cara unban / sholat';}
+function botJawab(q){q=q.toLowerCase();if(q.includes('legend')||q.includes('galaxy')||q.includes('20k'))return '🌌 PAKET LEGEND GALAXY 20K:\nPaket termahal! Semua VIP + PRO + foto profil sendiri + background galaxy + hujan uang + warna nama bebas + badge LEGEND + Mode Sultan + suara sambutan.\nBayar langsung Rp 20.000 ke admin, nggak bisa ditukar saldo absen.';if(q.includes('pro')||q.includes('sultan'))return '💎 PAKET PRO SULTAN 10K:\nSemua fitur VIP + 5 tema bebas ganti + avatar + gelar custom + badge PRO + nama chat pelangi.\nTukar 10K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan PRO 10K.';if(q.includes('vip'))return '👑 PAKET VIP 5K:\nTema ungu neon + badge VIP + bintang emas jatuh + nama chat emas.\nTukar 5K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan VIP 5K.';if(q.includes('sholat')||q.includes('solat'))return sholatData?('🕌 JADWAL SHOLAT HARI INI:\nSubuh '+sholatData.Fajr.slice(0,5)+'\nDzuhur '+sholatData.Dhuhr.slice(0,5)+'\nAshar '+sholatData.Asr.slice(0,5)+'\nMaghrib '+sholatData.Maghrib.slice(0,5)+'\nIsya '+sholatData.Isha.slice(0,5)+'\n\nPencet card Jadwal Sholat buat lihat countdown-nya!'):'Jadwal sholat lagi dimuat, pencet card Jadwal Sholat dulu ya 🕌';if(q.includes('unban')||q.includes('buka kunci')||q.includes('buka ban'))return 'Cara biar akun kamu pulih:\n\n1. Tukar Kode Unban 15K\n2. Chat admin harus pakai tukar hadiah\n3. Kalau udah dapat kode unban nya jangan dibagikan, kalau dibagikan akan admin ubah.';if(q.includes('harga')||q.includes('nokos')||q.includes('beli'))return '💰 HARGA NOKOS:\n• Nokos Biasa: Rp 3.000 - 5.000\n• Web Nokos: Rp 10.000\n\nChat admin buat beli ya!';if(q.includes('absen'))return '📅 CARA ABSEN:\nLogin tiap hari > klik Absen Hari Ini\nDapet Rp 1.000 otomatis!\n5 hari = Rp 5.000, 10 hari = Rp 10.000, 15 hari = Rp 15.000';if(q.includes('tukar')||q.includes('hadiah')||q.includes('fitur'))return '🎁 TUKAR HADIAH:\n• 5K = Paket VIP (tema ungu neon + badge VIP + bintang emas)\n• 10K = Paket PRO Sultan (semua VIP + 5 tema + avatar + gelar custom + nama chat pelangi)\n• 15K = Kode Unban (buka akun ke-ban)\n\n🌌 LEGEND 20K nggak ada di sini, itu bayar langsung ke admin.\nKlik Tukar, langsung ke WA admin!';if(q.includes('bayar')||q.includes('qris')||q.includes('payment'))return '💳 CARA BAYAR:\n1. Scan QRIS di web\n2. Atau transfer NoRek\n3. Cek nama + nominal\n4. Klik "kalo dah bayar pencet ni"';if(q.includes('ban')||q.includes('banned')||q.includes('ke ban')||q.includes('kunci'))return '⛔ CARA BIAR AKUN KE-BAN:\n\n1. Ganti tanggal / jam HP ke belakang (mundur)\n2. Edit saldo pake Inspect / ubah data di HP\n3. Klik spam tombol absen (>8x dalam 2 detik) = LANGSUNG BAN PERMANEN!\n4. Toxic di Chat Bareng 1x = LANGSUNG BAN PERMANEN!\n5. Maksa tukar hadiah pas akun udah ke-ban\n6. Otak-atik web, klik kanan, F12, View Source = LANGSUNG BAN PERMANEN!\n\nKalo udah ke-ban, tombol absen jadi "Akun Terkunci".';if(q.includes('admin')||q.includes('chat')||q==='min')return 'Chat admin di sini ya:\nhttps://wa.me/628842110366';if(q.includes('halo')||q.includes('hai')||q==='hi')return 'Halo juga! 😁 Mau beli nokos atau mau absen dulu?';return 'Gue belum paham 😅\nCoba ketik: harga / absen / tukar / vip / pro / legend / bayar / admin / cara ke ban / cara unban / sholat';}
 
 let chatUnread=0,chatChannel=null,chatSpam=[];
 try{chatChannel=new BroadcastChannel('dikzz_chat');chatChannel.onmessage=()=>chatRender();}catch(e){}
@@ -515,6 +526,186 @@ function toggleEfekPRO(){
 }
 terapkanPRO();
 // END PISAH PAKET PRO SULTAN 10K
+
+// PISAH: PAKET LEGEND GALAXY 20K
+const KODE_LEGEND = 'LEGEND20K-DIKZZ-GALAXY';
+(function(){
+  let style=document.createElement('style');
+  style.textContent=`
+    body.legend-on{background:radial-gradient(circle at 20% 20%,#312e81,#000 55%),radial-gradient(circle at 80% 90%,#581c87,#000 50%) !important}
+    body.legend-on .card,body.legend-on .clock-card,body.legend-on .tab-wrap,body.legend-on .countdown-card{border-color:#8b5cf6;box-shadow:0 0 34px rgba(139,92,246,.55)}
+    #legendBadge{display:none;background:linear-gradient(90deg,#312e81,#c084fc,#22d3ee,#312e81);background-size:200% 100%;color:white;font-size:11px;font-weight:900;padding:4px 10px;border-radius:99px;margin-left:8px;letter-spacing:1px;animation:proGeser 2s linear infinite}
+    #legendFoto{display:none;width:38px;height:38px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;border:2px solid #c084fc;box-shadow:0 0 14px #8b5cf6}
+    #legendFx{position:fixed;inset:0;pointer-events:none;z-index:0}
+    .legend-jatuh{position:fixed;top:-40px;pointer-events:none;z-index:0;animation:legendJatuh linear forwards}
+    @keyframes legendJatuh{to{transform:translateY(110vh) rotate(360deg)}}
+    .legend-confetti{position:fixed;width:10px;height:16px;pointer-events:none;z-index:9998;animation:legendConfetti 1.6s ease-out forwards}
+    @keyframes legendConfetti{to{transform:translate(var(--geser),70vh) rotate(720deg);opacity:0}}
+    #legendPopup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9999;overflow-y:auto;padding:20px}
+    .legend-efek-btn{background:#050b18;border:1px solid #334155;border-radius:14px;font-size:26px;padding:10px 14px;cursor:pointer}
+  `;
+  document.head.appendChild(style);
+  let foto=document.createElement('img');foto.id='legendFoto';foto.alt='Foto profil';
+  document.getElementById('proAvatar').before(foto);
+  let badge=document.createElement('span');badge.id='legendBadge';badge.textContent='🌌 LEGEND';
+  document.getElementById('proBadge').after(badge);
+  let popup=document.createElement('div');popup.id='legendPopup';
+  popup.innerHTML=`<div style="max-width:420px;margin:30px auto;background:#0b1526;border:1px solid #8b5cf6;border-radius:28px;padding:22px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><h3 style="font-size:22px">🌌 Pengaturan LEGEND</h3><button onclick="tutupPengaturanLEGEND()" style="background:#050b18;border:1px solid #334155;color:white;width:32px;height:32px;border-radius:99px;cursor:pointer;font-weight:800">✕</button></div>
+    <p style="color:#94a3b8;font-size:14px;margin-top:6px">Paket termahal Dikzz Store. Atur sesuka kamu.</p>
+    <h4 style="margin-top:18px">📸 Foto Profil</h4>
+    <input type="file" id="legendFotoInput" accept="image/*" style="width:100%;margin-top:10px;color:#cbd5e1">
+    <button class="tab-btn" style="background:#1e293b;color:white;margin-top:10px" onclick="hapusFotoLEGEND()">Hapus Foto</button>
+    <h4 style="margin-top:20px">🌧️ Hujan Efek</h4>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+      <button class="legend-efek-btn" onclick="setEfekLEGEND('💸')">💸</button>
+      <button class="legend-efek-btn" onclick="setEfekLEGEND('⭐')">⭐</button>
+      <button class="legend-efek-btn" onclick="setEfekLEGEND('🔥')">🔥</button>
+      <button class="legend-efek-btn" onclick="setEfekLEGEND('🌸')">🌸</button>
+      <button class="legend-efek-btn" onclick="setEfekLEGEND('')">🚫</button>
+    </div>
+    <h4 style="margin-top:20px">🎨 Warna Nama</h4>
+    <input type="color" id="legendWarnaInput" value="#facc15" style="width:100%;height:52px;border:none;border-radius:14px;background:#050b18;margin-top:10px;cursor:pointer" onchange="setWarnaLEGEND(this.value)">
+    <button class="tab-btn" style="background:linear-gradient(90deg,#facc15,#f472b6,#22d3ee);color:#0f172a;margin-top:18px" onclick="modeSultanLEGEND()">👑 MODE SULTAN</button>
+    <button class="tab-btn" style="background:#1e293b;color:white;margin-top:10px" onclick="toggleSuaraLEGEND()" id="legendSuaraBtn">🔊 Suara Sambutan: ON</button>
+  </div>`;
+  document.body.appendChild(popup);
+  popup.addEventListener('click',e=>{if(e.target.id==='legendPopup')tutupPengaturanLEGEND();});
+  document.getElementById('legendFotoInput').addEventListener('change',function(){
+    let file=this.files&&this.files[0];if(!file)return;
+    let reader=new FileReader();
+    reader.onload=function(){
+      let img=new Image();
+      img.onload=function(){
+        let canvas=document.createElement('canvas');
+        let ukuran=256;canvas.width=ukuran;canvas.height=ukuran;
+        let ctx=canvas.getContext('2d');
+        let sisi=Math.min(img.width,img.height);
+        ctx.drawImage(img,(img.width-sisi)/2,(img.height-sisi)/2,sisi,sisi,0,0,ukuran,ukuran);
+        try{
+          localStorage.setItem('dikzz_legend_foto',canvas.toDataURL('image/jpeg',0.8));
+          terapkanLEGEND();alert('📸 Foto profil LEGEND kepasang!');
+        }catch(e){alert('Foto kegedean buat disimpan di HP ini, coba foto lain.');}
+      };
+      img.src=reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
+})();
+let legendFxJalan=false,legendHujanTimer=null,legendSuaraSudah=false;
+function buatGalaxyLEGEND(){
+  if(legendFxJalan)return;legendFxJalan=true;
+  let canvas=document.createElement('canvas');canvas.id='legendFx';document.body.appendChild(canvas);
+  let ctx=canvas.getContext('2d'),bintang=[];
+  function ukuran(){canvas.width=innerWidth;canvas.height=innerHeight;}
+  ukuran();addEventListener('resize',ukuran);
+  for(let i=0;i<140;i++)bintang.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.8+0.3,kelip:Math.random()*Math.PI*2});
+  (function gerak(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    bintang.forEach(b=>{
+      b.kelip+=0.03;
+      ctx.globalAlpha=0.4+Math.abs(Math.sin(b.kelip))*0.6;
+      ctx.fillStyle='#e9d5ff';
+      ctx.beginPath();ctx.arc(b.x,b.y,b.r,0,Math.PI*2);ctx.fill();
+      b.y+=0.15;if(b.y>canvas.height){b.y=-2;b.x=Math.random()*canvas.width;}
+    });
+    ctx.globalAlpha=1;
+    if(document.body.classList.contains('legend-on'))requestAnimationFrame(gerak);
+    else{legendFxJalan=false;canvas.remove();}
+  })();
+}
+function mulaiHujanLEGEND(){
+  if(legendHujanTimer)clearInterval(legendHujanTimer);
+  let emoji=localStorage.getItem('dikzz_legend_efek');
+  if(emoji===null)emoji='💸';
+  if(!emoji||localStorage.getItem('dikzz_legend')!=='1')return;
+  legendHujanTimer=setInterval(()=>{
+    if(document.hidden)return;
+    let e=document.createElement('div');e.className='legend-jatuh';e.textContent=emoji;
+    e.style.left=(Math.random()*96)+'vw';
+    e.style.fontSize=(18+Math.random()*22)+'px';
+    e.style.animationDuration=(3.5+Math.random()*3)+'s';
+    document.body.appendChild(e);
+    setTimeout(()=>e.remove(),7000);
+  },700);
+}
+function suaraSambutanLEGEND(){
+  if(legendSuaraSudah||localStorage.getItem('dikzz_legend_suara')==='0')return;
+  if(!('speechSynthesis' in window))return;
+  legendSuaraSudah=true;
+  try{
+    let ucap=new SpeechSynthesisUtterance('Selamat datang, Sultan '+(localStorage.getItem('dikzz_session')||'')+'. Paket Legend Galaxy aktif.');
+    ucap.lang='id-ID';ucap.rate=0.95;
+    speechSynthesis.speak(ucap);
+  }catch(e){}
+}
+function terapkanLEGEND(){
+  let aktif=localStorage.getItem('dikzz_legend')==='1';
+  document.body.classList.toggle('legend-on',aktif);
+  document.getElementById('legendBadge').style.display=aktif?'inline-block':'none';
+  let foto=document.getElementById('legendFoto');
+  let dataFoto=localStorage.getItem('dikzz_legend_foto');
+  if(aktif&&dataFoto){foto.src=dataFoto;foto.style.display='inline-block';document.getElementById('proAvatar').style.display='none';}
+  else foto.style.display='none';
+  let nama=document.getElementById('userNameTampil');
+  if(aktif){
+    localStorage.setItem('dikzz_vip','1');
+    localStorage.setItem('dikzz_pro','1');
+    if(typeof terapkanVIP==='function')terapkanVIP();
+    if(typeof terapkanPRO==='function')terapkanPRO();
+    if(dataFoto)document.getElementById('proAvatar').style.display='none';
+    nama.style.color=localStorage.getItem('dikzz_legend_warna')||'#facc15';
+    nama.style.textShadow='0 0 12px '+(localStorage.getItem('dikzz_legend_warna')||'#facc15');
+    buatGalaxyLEGEND();mulaiHujanLEGEND();
+  }else{
+    nama.style.color='#7dd3fc';nama.style.textShadow='';
+    if(legendHujanTimer)clearInterval(legendHujanTimer);
+  }
+}
+function aktifkanLEGEND(){
+  document.getElementById('menu').classList.remove('show');
+  if(localStorage.getItem('dikzz_legend')==='1'){alert('🌌 LEGEND kamu udah aktif! Buka Pengaturan LEGEND.');return false;}
+  let kode=prompt('Masukin kode LEGEND dari admin:');
+  if(kode===null)return false;
+  if(kode.trim().toUpperCase()===KODE_LEGEND){
+    localStorage.setItem('dikzz_legend','1');
+    terapkanLEGEND();modeSultanLEGEND();suaraSambutanLEGEND();
+    alert('🌌 LEGEND GALAXY AKTIF PERMANEN!\n\nVIP + PRO kebuka semua. Buka menu ☰ > Pengaturan LEGEND buat pasang foto profil!');
+  }else alert('❌ Kode LEGEND salah. Paket ini bayar 20K ke admin dulu ya.');
+  return false;
+}
+function bukaPengaturanLEGEND(){
+  document.getElementById('menu').classList.remove('show');
+  if(localStorage.getItem('dikzz_legend')!=='1'){alert('🌌 Ini khusus LEGEND 20K.\nBayar langsung ke admin, nggak bisa ditukar saldo absen.');return false;}
+  document.getElementById('legendWarnaInput').value=localStorage.getItem('dikzz_legend_warna')||'#facc15';
+  document.getElementById('legendSuaraBtn').textContent='🔊 Suara Sambutan: '+(localStorage.getItem('dikzz_legend_suara')==='0'?'OFF':'ON');
+  document.getElementById('legendPopup').style.display='block';
+  return false;
+}
+function tutupPengaturanLEGEND(){document.getElementById('legendPopup').style.display='none';}
+function hapusFotoLEGEND(){localStorage.removeItem('dikzz_legend_foto');terapkanLEGEND();alert('Foto profil dihapus.');}
+function setEfekLEGEND(e){localStorage.setItem('dikzz_legend_efek',e);mulaiHujanLEGEND();}
+function setWarnaLEGEND(w){localStorage.setItem('dikzz_legend_warna',w);terapkanLEGEND();}
+function toggleSuaraLEGEND(){
+  let mati=localStorage.getItem('dikzz_legend_suara')==='0';
+  localStorage.setItem('dikzz_legend_suara',mati?'1':'0');
+  document.getElementById('legendSuaraBtn').textContent='🔊 Suara Sambutan: '+(mati?'ON':'OFF');
+  if(mati){legendSuaraSudah=false;suaraSambutanLEGEND();}
+}
+function modeSultanLEGEND(){
+  let warna=['#facc15','#f472b6','#22d3ee','#4ade80','#c084fc','#fb923c'];
+  for(let i=0;i<70;i++){
+    let c=document.createElement('div');c.className='legend-confetti';
+    c.style.left=(Math.random()*100)+'vw';c.style.top='-20px';
+    c.style.background=warna[i%warna.length];
+    c.style.setProperty('--geser',((Math.random()*240)-120)+'px');
+    c.style.animationDelay=(Math.random()*0.4)+'s';
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),2200);
+  }
+}
+terapkanLEGEND();
+// END PISAH PAKET LEGEND GALAXY 20K
 
 // PISAH: ANTI ONAR - BAN PERMANEN TANPA PERINGATAN
 (function(){
