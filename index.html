@@ -261,7 +261,7 @@ function botToggle(){let box=document.getElementById('botBox');box.classList.tog
 function botAdd(teks,me){let c=document.getElementById('botChat');let d=document.createElement('div');d.className='botMsg'+(me?' me':'');d.innerText=teks;c.appendChild(d);c.scrollTop=c.scrollHeight;}
 function botAsk(q){document.getElementById('botBox').classList.add('show');if(!botOpened){botOpened=true;botAdd('Halo! Gue Bot Dikzz 🤖');}botSend(q);}
 function botSend(teksManual){let inp=document.getElementById('botInput');let q=(teksManual||inp.value).trim();if(!q)return;botAdd(q,true);inp.value='';setTimeout(()=>botAdd(botJawab(q)),400);}
-function botJawab(q){q=q.toLowerCase();if(q.includes('pro')||q.includes('sultan'))return '💎 PAKET PRO SULTAN 10K:\nSemua fitur VIP + 5 tema bebas ganti + avatar + gelar custom + badge PRO + nama chat pelangi.\nTukar 10K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan PRO 10K.';if(q.includes('vip'))return '👑 PAKET VIP 5K:\nTema ungu neon + badge VIP + bintang emas jatuh + nama chat emas.\nTukar 5K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan VIP 5K.';if(q.includes('sholat')||q.includes('solat'))return sholatData?('🕌 JADWAL SHOLAT HARI INI:\nSubuh '+sholatData.Fajr.slice(0,5)+'\nDzuhur '+sholatData.Dhuhr.slice(0,5)+'\nAshar '+sholatData.Asr.slice(0,5)+'\nMaghrib '+sholatData.Maghrib.slice(0,5)+'\nIsya '+sholatData.Isha.slice(0,5)+'\n\nPencet card Jadwal Sholat buat lihat countdown-nya!'):'Jadwal sholat lagi dimuat, pencet card Jadwal Sholat dulu ya 🕌';if(q.includes('unban')||q.includes('buka kunci')||q.includes('buka ban'))return 'Cara biar akun kamu pulih:\n\n1. Tukar Kode Unban 15K\n2. Chat admin harus pakai tukar hadiah\n3. Kalau udah dapat kode unban nya jangan dibagikan, kalau dibagikan akan admin ubah.';if(q.includes('harga')||q.includes('nokos')||q.includes('beli'))return '💰 HARGA NOKOS:\n• Nokos Biasa: Rp 3.000 - 5.000\n• Web Nokos: Rp 10.000\n\nChat admin buat beli ya!';if(q.includes('absen'))return '📅 CARA ABSEN:\nLogin tiap hari > klik Absen Hari Ini\nDapet Rp 1.000 otomatis!\n5 hari = Rp 5.000, 10 hari = Rp 10.000, 15 hari = Rp 15.000';if(q.includes('tukar')||q.includes('hadiah')||q.includes('fitur'))return '🎁 TUKAR HADIAH:\n• 5K = Paket VIP (tema ungu neon + badge VIP + bintang emas)\n• 10K = Paket PRO Sultan (semua VIP + 5 tema + avatar + gelar custom + nama chat pelangi)\n• 15K = Kode Unban (buka akun ke-ban)\n\nKlik Tukar, langsung ke WA admin!';if(q.includes('bayar')||q.includes('qris')||q.includes('payment'))return '💳 CARA BAYAR:\n1. Scan QRIS di web\n2. Atau transfer NoRek\n3. Cek nama + nominal\n4. Klik "kalo dah bayar pencet ni"';if(q.includes('ban')||q.includes('banned')||q.includes('ke ban')||q.includes('kunci'))return '⛔ CARA BIAR AKUN KE-BAN:\n\n1. Ganti tanggal / jam HP ke belakang (mundur)\n2. Edit saldo pake Inspect / ubah data di HP\n3. Klik spam tombol absen (>8x dalam 2 detik) = LANGSUNG BAN PERMANEN!\n4. Toxic di Chat Bareng 1x = LANGSUNG BAN PERMANEN!\n5. Maksa tukar hadiah pas akun udah ke-ban\n\nKalo udah ke-ban, tombol absen jadi "Akun Terkunci".';if(q.includes('admin')||q.includes('chat')||q==='min')return 'Chat admin di sini ya:\nhttps://wa.me/628842110366';if(q.includes('halo')||q.includes('hai')||q==='hi')return 'Halo juga! 😁 Mau beli nokos atau mau absen dulu?';return 'Gue belum paham 😅\nCoba ketik: harga / absen / tukar / vip / pro / bayar / admin / cara ke ban / cara unban / sholat';}
+function botJawab(q){q=q.toLowerCase();if(q.includes('pro')||q.includes('sultan'))return '💎 PAKET PRO SULTAN 10K:\nSemua fitur VIP + 5 tema bebas ganti + avatar + gelar custom + badge PRO + nama chat pelangi.\nTukar 10K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan PRO 10K.';if(q.includes('vip'))return '👑 PAKET VIP 5K:\nTema ungu neon + badge VIP + bintang emas jatuh + nama chat emas.\nTukar 5K di menu Tukar Hadiah, admin kirim kodenya, terus aktifin di menu ☰ > Aktifkan VIP 5K.';if(q.includes('sholat')||q.includes('solat'))return sholatData?('🕌 JADWAL SHOLAT HARI INI:\nSubuh '+sholatData.Fajr.slice(0,5)+'\nDzuhur '+sholatData.Dhuhr.slice(0,5)+'\nAshar '+sholatData.Asr.slice(0,5)+'\nMaghrib '+sholatData.Maghrib.slice(0,5)+'\nIsya '+sholatData.Isha.slice(0,5)+'\n\nPencet card Jadwal Sholat buat lihat countdown-nya!'):'Jadwal sholat lagi dimuat, pencet card Jadwal Sholat dulu ya 🕌';if(q.includes('unban')||q.includes('buka kunci')||q.includes('buka ban'))return 'Cara biar akun kamu pulih:\n\n1. Tukar Kode Unban 15K\n2. Chat admin harus pakai tukar hadiah\n3. Kalau udah dapat kode unban nya jangan dibagikan, kalau dibagikan akan admin ubah.';if(q.includes('harga')||q.includes('nokos')||q.includes('beli'))return '💰 HARGA NOKOS:\n• Nokos Biasa: Rp 3.000 - 5.000\n• Web Nokos: Rp 10.000\n\nChat admin buat beli ya!';if(q.includes('absen'))return '📅 CARA ABSEN:\nLogin tiap hari > klik Absen Hari Ini\nDapet Rp 1.000 otomatis!\n5 hari = Rp 5.000, 10 hari = Rp 10.000, 15 hari = Rp 15.000';if(q.includes('tukar')||q.includes('hadiah')||q.includes('fitur'))return '🎁 TUKAR HADIAH:\n• 5K = Paket VIP (tema ungu neon + badge VIP + bintang emas)\n• 10K = Paket PRO Sultan (semua VIP + 5 tema + avatar + gelar custom + nama chat pelangi)\n• 15K = Kode Unban (buka akun ke-ban)\n\nKlik Tukar, langsung ke WA admin!';if(q.includes('bayar')||q.includes('qris')||q.includes('payment'))return '💳 CARA BAYAR:\n1. Scan QRIS di web\n2. Atau transfer NoRek\n3. Cek nama + nominal\n4. Klik "kalo dah bayar pencet ni"';if(q.includes('ban')||q.includes('banned')||q.includes('ke ban')||q.includes('kunci'))return '⛔ CARA BIAR AKUN KE-BAN:\n\n1. Ganti tanggal / jam HP ke belakang (mundur)\n2. Edit saldo pake Inspect / ubah data di HP\n3. Klik spam tombol absen (>8x dalam 2 detik) = LANGSUNG BAN PERMANEN!\n4. Toxic di Chat Bareng 1x = LANGSUNG BAN PERMANEN!\n5. Maksa tukar hadiah pas akun udah ke-ban\n6. Otak-atik web, klik kanan, F12, View Source = LANGSUNG BAN PERMANEN!\n\nKalo udah ke-ban, tombol absen jadi "Akun Terkunci".';if(q.includes('admin')||q.includes('chat')||q==='min')return 'Chat admin di sini ya:\nhttps://wa.me/628842110366';if(q.includes('halo')||q.includes('hai')||q==='hi')return 'Halo juga! 😁 Mau beli nokos atau mau absen dulu?';return 'Gue belum paham 😅\nCoba ketik: harga / absen / tukar / vip / pro / bayar / admin / cara ke ban / cara unban / sholat';}
 
 let chatUnread=0,chatChannel=null,chatSpam=[];
 try{chatChannel=new BroadcastChannel('dikzz_chat');chatChannel.onmessage=()=>chatRender();}catch(e){}
@@ -274,7 +274,7 @@ function chatIsToxic(teks){let t=teks.toLowerCase().replace(/0/g,'o').replace(/1
 function chatKenaToxic(alasan){localStorage.setItem('dikzz_banned','1');alert('⛔ LANGSUNG BAN PERMANEN!\n\nAlasan: '+alasan+'\n\nGak ada peringatan, gak ada ampun.\nMau buka? Tukar Kode Unban 15K, chat admin.');tabTampilkan();document.getElementById('chatBox').classList.remove('show');}
 function chatSend(){if(localStorage.getItem('dikzz_banned')==='1'){alert('Akun kamu terkunci! Gak bisa chat dulu.');return;}let inp=document.getElementById('chatInput');let teks=inp.value.trim();if(!teks)return;let alasan=chatIsToxic(teks);if(alasan){inp.value='';chatKenaToxic(alasan);return;}let now=Date.now();chatSpam=chatSpam.filter(w=>now-w<10000);chatSpam.push(now);if(chatSpam.length>5){chatSpam=[];inp.value='';chatKenaToxic('spam chat');return;}let user=localStorage.getItem('dikzz_session')||'tamu';let list=chatGet();list.push({user:user,text:teks,time:Date.now()});chatSave(list);inp.value='';chatRender();}
 window.addEventListener('storage',function(e){if(e.key==='dikzz_chat_messages'){chatRender();if(!document.getElementById('chatBox').classList.contains('show')){chatUnread++;updateChatBadge();}}});
-function bukaBan(){let kode=prompt('Masukin kode admin buat buka ban:');if(kode===null)return false;if(kode.trim()==='JANGAN-JOMOK-STYLE-HALAL-AJA'){localStorage.removeItem('dikzz_banned');localStorage.removeItem('dikzz_lastSeen');alert('✅ Ban kebuka! Reload web-nya.');location.reload();}else{alert('❌ Kode salah!');}document.getElementById('menu').classList.remove('show');return false;}
+function bukaBan(){let kode=prompt('Masukin kode admin buat buka ban:');if(kode===null)return false;if(kode.trim()==='JANGAN-JOMOK-STYLE-HALAL-AJA'){localStorage.removeItem('dikzz_banned');localStorage.removeItem('dikzz_ban_alasan');localStorage.removeItem('dikzz_lastSeen');alert('✅ Ban kebuka! Reload web-nya.');location.reload();}else{alert('❌ Kode salah!');}document.getElementById('menu').classList.remove('show');return false;}
 document.addEventListener('click',function(e){let menu=document.getElementById('menu');if(menu&&!menu.contains(e.target)&&e.target.id!=='burgerBtn')menu.classList.remove('show');});
 
 // PISAH: JADWAL SHOLAT PER HP
@@ -515,6 +515,86 @@ function toggleEfekPRO(){
 }
 terapkanPRO();
 // END PISAH PAKET PRO SULTAN 10K
+
+// PISAH: ANTI ONAR - BAN PERMANEN TANPA PERINGATAN
+(function(){
+  const DOMAIN_RESMI = 'dikzzstore.github.io';
+  const PATH_RESMI = '/Belanja-aman-dan-terpecaya';
+  let host = location.hostname;
+  let lagiNgetes = host==='' || host==='localhost' || host==='127.0.0.1';
+
+  function banOnar(alasan){
+    if(document.getElementById('layarBanOnar')) return;
+    localStorage.setItem('dikzz_banned','1');
+    localStorage.setItem('dikzz_ban_alasan', alasan);
+    let layar=document.createElement('div');
+    layar.id='layarBanOnar';
+    layar.style.cssText='position:fixed;inset:0;background:#000;z-index:99999;display:grid;place-items:center;padding:24px;text-align:center';
+    layar.innerHTML='<div><div id="ikonBanOnar" style="font-size:64px;cursor:pointer">⛔</div><h2 style="color:#ef4444;letter-spacing:2px;margin:14px 0">BAN PERMANEN</h2><p style="color:#94a3b8;line-height:1.7;font-size:14px">Ketahuan otak-atik web Dikzz Store.<br>Gak ada peringatan, gak ada ampun.<br><br>Mau buka? Tukar Kode Unban 15K<br>atau chat admin.</p><a href="https://wa.me/628842110366?text=halo%20min,%20akun%20aku%20ke-ban%20onar" style="display:inline-block;margin-top:20px;background:#25D366;color:white;padding:14px 26px;border-radius:14px;text-decoration:none;font-weight:800">Chat Admin</a></div>';
+    document.body.appendChild(layar);
+    let klikIkon=0;
+    document.getElementById('ikonBanOnar').addEventListener('click',()=>{
+      klikIkon++;
+      if(klikIkon>=7){
+        klikIkon=0;
+        let kode=prompt('Masukin kode admin buat buka ban:');
+        if(kode && kode.trim()==='JANGAN-JOMOK-STYLE-HALAL-AJA'){
+          localStorage.removeItem('dikzz_banned');
+          localStorage.removeItem('dikzz_ban_alasan');
+          localStorage.removeItem('dikzz_lastSeen');
+          alert('✅ Ban kebuka! Reload web-nya.');
+          location.reload();
+        }else if(kode!==null) alert('❌ Kode salah!');
+      }
+    });
+    if(typeof tabTampilkan==='function') tabTampilkan();
+  }
+
+  // 1. Web dibuka bukan di domain + path resmi = hasil curian
+  if(!lagiNgetes && (host!==DOMAIN_RESMI || !location.pathname.startsWith(PATH_RESMI))){
+    document.body.innerHTML='';
+    banOnar('web curian di '+host+location.pathname);
+    return;
+  }
+
+  // 2. Klik kanan / tahan lama buat inspect
+  document.addEventListener('contextmenu', e=>{ e.preventDefault(); banOnar('klik kanan inspect'); });
+
+  // 3. Shortcut DevTools dan View Source
+  document.addEventListener('keydown', e=>{
+    let k=(e.key||'').toLowerCase();
+    if(e.key==='F12' ||
+      (e.ctrlKey && e.shiftKey && ['i','j','c'].includes(k)) ||
+      (e.ctrlKey && ['u','s'].includes(k)) ||
+      (e.metaKey && e.altKey && ['i','j','c','u'].includes(k))){
+      e.preventDefault();
+      banOnar('shortcut devtools');
+    }
+  });
+
+  // 4. DevTools kebuka (khusus layar lebar, HP nggak kena)
+  setInterval(()=>{
+    if(innerWidth>768 && (outerWidth-innerWidth>160 || outerHeight-innerHeight>160)){
+      banOnar('devtools kebuka');
+    }
+  },1000);
+
+  // 5. Isi web diubah lewat inspect
+  let sidikAwal=null;
+  function sidikWeb(){
+    let menu=document.getElementById('menu');
+    let tukar=document.querySelector('.tab-wrap');
+    return (menu?menu.innerHTML.length:0)+'|'+(tukar?tukar.innerHTML.length:0)+'|'+(typeof tabTukar==='function'?tabTukar.toString().length:0);
+  }
+  setTimeout(()=>{ sidikAwal=sidikWeb(); },1500);
+  setInterval(()=>{
+    if(sidikAwal && sidikWeb()!==sidikAwal) banOnar('isi web diubah');
+  },2000);
+
+  // 6. Udah pernah ke-ban onar, layar ban muncul lagi tiap buka
+  if(localStorage.getItem('dikzz_ban_alasan')) banOnar(localStorage.getItem('dikzz_ban_alasan'));
+})();
+// END PISAH ANTI ONAR
 
 if(localStorage.getItem('dikzz_session')){showMain();}else{showAuth();}
 chatRender();setMusicUI();
